@@ -1,0 +1,485 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <!-- A. Authentication & Onboarding -->
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="tz.sayuu.app.ui.auth.SplashFragment"
+        android:label="@string/app_name">
+        <action
+            android:id="@+id/action_splash_to_home"
+            app:destination="@id/mwanzoFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_splash_to_welcome"
+            app:destination="@id/welcomeFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/welcomeFragment"
+        android:name="tz.sayuu.app.ui.auth.WelcomeFragment"
+        android:label="@string/welcome_title">
+        <action
+            android:id="@+id/action_welcome_to_register"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_welcome_to_login"
+            app:destination="@id/loginFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="tz.sayuu.app.ui.auth.LoginFragment"
+        android:label="@string/login">
+        <action
+            android:id="@+id/action_login_to_home"
+            app:destination="@id/mwanzoFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_login_to_approval"
+            app:destination="@id/accountApprovalFragment" />
+        <action
+            android:id="@+id/action_login_to_forgot"
+            app:destination="@id/forgotPasswordFragment" />
+        <action
+            android:id="@+id/action_login_to_register"
+            app:destination="@id/registerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="tz.sayuu.app.ui.auth.RegisterFragment"
+        android:label="@string/register_title">
+        <action
+            android:id="@+id/action_register_to_home"
+            app:destination="@id/mwanzoFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_register_to_otp"
+            app:destination="@id/otpVerificationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/otpVerificationFragment"
+        android:name="tz.sayuu.app.ui.auth.OtpVerificationFragment"
+        android:label="@string/otp_title">
+        <action
+            android:id="@+id/action_otp_to_approval"
+            app:destination="@id/accountApprovalFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/forgotPasswordFragment"
+        android:name="tz.sayuu.app.ui.auth.ForgotPasswordFragment"
+        android:label="@string/forgot_title">
+        <action
+            android:id="@+id/action_forgot_to_reset"
+            app:destination="@id/resetPasswordFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/resetPasswordFragment"
+        android:name="tz.sayuu.app.ui.auth.ResetPasswordFragment"
+        android:label="@string/reset_title">
+        <action
+            android:id="@+id/action_reset_to_login"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/accountApprovalFragment"
+        android:name="tz.sayuu.app.ui.auth.AccountApprovalFragment"
+        android:label="@string/approval_title">
+        <action
+            android:id="@+id/action_approval_to_home"
+            app:destination="@id/mwanzoFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- B. Root 1: Dashboard (Home) -->
+    <fragment
+        android:id="@+id/mwanzoFragment"
+        android:name="tz.sayuu.app.ui.home.MwanzoFragment"
+        android:label="@string/nav_home">
+        <action
+            android:id="@+id/action_home_to_offlineInfo"
+            app:destination="@id/offlineInfoFragment" />
+        <action
+            android:id="@+id/action_home_to_noInternet"
+            app:destination="@id/noInternetFragment" />
+        <action
+            android:id="@+id/action_home_to_search"
+            app:destination="@id/searchFragment" />
+        <action
+            android:id="@+id/action_home_to_notifications"
+            app:destination="@id/notificationsFragment" />
+        <action
+            android:id="@+id/action_home_to_newCollection"
+            app:destination="@id/newCollectionFragment" />
+        <action
+            android:id="@+id/action_home_to_registerFarmer"
+            app:destination="@id/registerFarmerFragment" />
+        <action
+            android:id="@+id/action_home_to_collectionHistory"
+            app:destination="@id/collectionHistoryFragment" />
+        <action
+            android:id="@+id/action_home_to_payments"
+            app:destination="@id/malipoFragment" />
+        <action
+            android:id="@+id/action_home_to_syncCentre"
+            app:destination="@id/syncCentreFragment" />
+        <action
+            android:id="@+id/action_home_to_collectionDetails"
+            app:destination="@id/collectionDetailsFragment" />
+    </fragment>
+
+    <!-- C. Root 2: Farmers -->
+    <fragment
+        android:id="@+id/watejaFragment"
+        android:name="tz.sayuu.app.ui.customers.WatejaFragment"
+        android:label="@string/nav_customers">
+        <action
+            android:id="@+id/action_customers_to_registerFarmer"
+            app:destination="@id/registerFarmerFragment" />
+        <action
+            android:id="@+id/action_customers_to_farmerDetails"
+            app:destination="@id/farmerDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFarmerFragment"
+        android:name="tz.sayuu.app.ui.customers.RegisterFarmerFragment"
+        android:label="@string/register_farmer_title" />
+
+    <fragment
+        android:id="@+id/farmerDetailsFragment"
+        android:name="tz.sayuu.app.ui.customers.FarmerDetailsFragment"
+        android:label="@string/farmer_details_title">
+        <action
+            android:id="@+id/action_farmerDetails_to_newCollection"
+            app:destination="@id/newCollectionFragment" />
+        <action
+            android:id="@+id/action_farmerDetails_to_editFarmer"
+            app:destination="@id/editFarmerFragment" />
+        <action
+            android:id="@+id/action_farmerDetails_to_farmerCard"
+            app:destination="@id/farmerCardFragment" />
+        <action
+            android:id="@+id/action_farmerDetails_to_pdfPreview"
+            app:destination="@id/pdfPreviewFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/farmerCardFragment"
+        android:name="tz.sayuu.app.ui.customers.FarmerCardFragment"
+        android:label="@string/farmer_card_title" />
+
+    <fragment
+        android:id="@+id/editFarmerFragment"
+        android:name="tz.sayuu.app.ui.customers.EditFarmerFragment"
+        android:label="@string/edit_farmer_title" />
+
+    <!-- D. Root 3: Collection -->
+    <fragment
+        android:id="@+id/kusanyaFragment"
+        android:name="tz.sayuu.app.ui.collections.KusanyaFragment"
+        android:label="@string/nav_collect">
+        <action
+            android:id="@+id/action_collect_to_newCollection"
+            app:destination="@id/newCollectionFragment" />
+        <action
+            android:id="@+id/action_collect_to_collectionHistory"
+            app:destination="@id/collectionHistoryFragment" />
+        <action
+            android:id="@+id/action_collect_to_syncCentre"
+            app:destination="@id/syncCentreFragment" />
+        <action
+            android:id="@+id/action_collect_to_collectionDetails"
+            app:destination="@id/collectionDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/newCollectionFragment"
+        android:name="tz.sayuu.app.ui.collections.NewCollectionFragment"
+        android:label="@string/new_collection">
+        <action
+            android:id="@+id/action_newCollection_to_permissionExplanation"
+            app:destination="@id/permissionExplanationFragment" />
+        <action
+            android:id="@+id/action_newCollection_to_confirmation"
+            app:destination="@id/collectionConfirmationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/collectionConfirmationFragment"
+        android:name="tz.sayuu.app.ui.collections.CollectionConfirmationFragment"
+        android:label="@string/confirm_collection_title">
+        <action
+            android:id="@+id/action_confirmation_to_success"
+            app:destination="@id/collectionSuccessFragment"
+            app:popUpTo="@id/newCollectionFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/collectionSuccessFragment"
+        android:name="tz.sayuu.app.ui.collections.CollectionSuccessFragment"
+        android:label="@string/collection_success_title">
+        <action
+            android:id="@+id/action_success_to_newCollection"
+            app:destination="@id/newCollectionFragment"
+            app:popUpTo="@id/collectionSuccessFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_success_to_details"
+            app:destination="@id/collectionDetailsFragment" />
+        <action
+            android:id="@+id/action_success_to_receipt"
+            app:destination="@id/receiptPreviewFragment" />
+        <action
+            android:id="@+id/action_success_to_collect"
+            app:destination="@id/kusanyaFragment"
+            app:popUpTo="@id/kusanyaFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/collectionHistoryFragment"
+        android:name="tz.sayuu.app.ui.collections.CollectionHistoryFragment"
+        android:label="@string/collection_history">
+        <action
+            android:id="@+id/action_history_to_collectionDetails"
+            app:destination="@id/collectionDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/collectionDetailsFragment"
+        android:name="tz.sayuu.app.ui.collections.CollectionDetailsFragment"
+        android:label="@string/collection_details_title">
+        <action
+            android:id="@+id/action_collectionDetails_to_receiptPreview"
+            app:destination="@id/receiptPreviewFragment" />
+    </fragment>
+
+    <!-- E. Root 4: Reports -->
+    <fragment
+        android:id="@+id/ripotiFragment"
+        android:name="tz.sayuu.app.ui.reports.RipotiFragment"
+        android:label="@string/nav_reports">
+        <action
+            android:id="@+id/action_reports_to_daily"
+            app:destination="@id/dailyReportFragment" />
+        <action
+            android:id="@+id/action_reports_to_weekly"
+            app:destination="@id/weeklyReportFragment" />
+        <action
+            android:id="@+id/action_reports_to_monthly"
+            app:destination="@id/monthlyReportFragment" />
+        <action
+            android:id="@+id/action_reports_to_farmerPerformance"
+            app:destination="@id/farmerPerformanceFragment" />
+        <action
+            android:id="@+id/action_reports_to_breakdown"
+            app:destination="@id/reportBreakdownFragment" />
+        <action
+            android:id="@+id/action_reports_to_export"
+            app:destination="@id/reportExportFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dailyReportFragment"
+        android:name="tz.sayuu.app.ui.reports.DailyReportFragment"
+        android:label="@string/daily_report">
+        <action
+            android:id="@+id/action_dailyReport_to_export"
+            app:destination="@id/reportExportFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/weeklyReportFragment"
+        android:name="tz.sayuu.app.ui.reports.WeeklyReportFragment"
+        android:label="@string/weekly_report">
+        <action
+            android:id="@+id/action_weeklyReport_to_export"
+            app:destination="@id/reportExportFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/monthlyReportFragment"
+        android:name="tz.sayuu.app.ui.reports.MonthlyReportFragment"
+        android:label="@string/monthly_report">
+        <action
+            android:id="@+id/action_monthlyReport_to_export"
+            app:destination="@id/reportExportFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/farmerPerformanceFragment"
+        android:name="tz.sayuu.app.ui.reports.FarmerPerformanceFragment"
+        android:label="@string/farmer_performance">
+        <action
+            android:id="@+id/action_farmerPerf_to_farmerDetails"
+            app:destination="@id/farmerDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/reportBreakdownFragment"
+        android:name="tz.sayuu.app.ui.reports.ReportBreakdownFragment"
+        android:label="@string/screen_reports">
+        <action
+            android:id="@+id/action_breakdown_to_export"
+            app:destination="@id/reportExportFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/reportExportFragment"
+        android:name="tz.sayuu.app.ui.reports.ReportExportFragment"
+        android:label="@string/export_reports">
+        <action
+            android:id="@+id/action_export_to_pdfPreview"
+            app:destination="@id/pdfPreviewFragment" />
+    </fragment>
+
+    <!-- F. Root 5: Settings -->
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="tz.sayuu.app.ui.settings.SettingsFragment"
+        android:label="@string/nav_settings">
+        <action
+            android:id="@+id/action_settings_to_resetPassword"
+            app:destination="@id/resetPasswordFragment" />
+        <action
+            android:id="@+id/action_settings_to_welcome"
+            app:destination="@id/welcomeFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_settings_to_noInternet"
+            app:destination="@id/noInternetFragment" />
+        <action
+            android:id="@+id/action_settings_to_syncCentre"
+            app:destination="@id/syncCentreFragment" />
+        <action
+            android:id="@+id/action_settings_to_reportExport"
+            app:destination="@id/reportExportFragment" />
+        <action
+            android:id="@+id/action_settings_to_helpCentre"
+            app:destination="@id/helpCentreFragment" />
+    </fragment>
+
+    <!-- G. Secondary Screens -->
+    <fragment
+        android:id="@+id/malipoFragment"
+        android:name="tz.sayuu.app.ui.payments.MalipoFragment"
+        android:label="@string/screen_payments">
+        <action
+            android:id="@+id/action_payments_to_farmerDetails"
+            app:destination="@id/farmerDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="tz.sayuu.app.ui.secondary.NotificationsFragment"
+        android:label="@string/notifications_title">
+        <action
+            android:id="@+id/action_notifications_to_details"
+            app:destination="@id/notificationDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/notificationDetailsFragment"
+        android:name="tz.sayuu.app.ui.secondary.NotificationDetailsFragment"
+        android:label="@string/notification_details_title">
+        <action
+            android:id="@+id/action_notificationDetails_to_collectionDetails"
+            app:destination="@id/collectionDetailsFragment" />
+        <action
+            android:id="@+id/action_notificationDetails_to_syncCentre"
+            app:destination="@id/syncCentreFragment" />
+        <action
+            android:id="@+id/action_notificationDetails_to_offlineInfo"
+            app:destination="@id/offlineInfoFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/syncCentreFragment"
+        android:name="tz.sayuu.app.ui.secondary.SyncCentreFragment"
+        android:label="@string/sync_centre_title">
+        <action
+            android:id="@+id/action_syncCentre_to_syncDetails"
+            app:destination="@id/syncDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/syncDetailsFragment"
+        android:name="tz.sayuu.app.ui.secondary.SyncDetailsFragment"
+        android:label="@string/sync_details_title" />
+
+    <fragment
+        android:id="@+id/receiptPreviewFragment"
+        android:name="tz.sayuu.app.ui.secondary.ReceiptPreviewFragment"
+        android:label="@string/receipt_preview_title" />
+
+    <fragment
+        android:id="@+id/pdfPreviewFragment"
+        android:name="tz.sayuu.app.ui.secondary.PdfPreviewFragment"
+        android:label="@string/pdf_preview_title" />
+
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="tz.sayuu.app.ui.secondary.SearchFragment"
+        android:label="@string/global_search_title">
+        <action
+            android:id="@+id/action_search_to_farmerDetails"
+            app:destination="@id/farmerDetailsFragment" />
+        <action
+            android:id="@+id/action_search_to_collectionDetails"
+            app:destination="@id/collectionDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/helpCentreFragment"
+        android:name="tz.sayuu.app.ui.secondary.HelpCentreFragment"
+        android:label="@string/help_centre_title">
+        <action
+            android:id="@+id/action_helpCentre_to_contactSupport"
+            app:destination="@id/contactSupportFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/contactSupportFragment"
+        android:name="tz.sayuu.app.ui.secondary.ContactSupportFragment"
+        android:label="@string/contact_support_title" />
+
+    <fragment
+        android:id="@+id/permissionExplanationFragment"
+        android:name="tz.sayuu.app.ui.secondary.PermissionExplanationFragment"
+        android:label="@string/permission_explanation_title" />
+
+    <fragment
+        android:id="@+id/offlineInfoFragment"
+        android:name="tz.sayuu.app.ui.secondary.OfflineInfoFragment"
+        android:label="@string/offline_info_title" />
+
+    <fragment
+        android:id="@+id/noInternetFragment"
+        android:name="tz.sayuu.app.ui.secondary.NoInternetFragment"
+        android:label="@string/no_internet_title" />
+
+    <fragment
+        android:id="@+id/errorStateFragment"
+        android:name="tz.sayuu.app.ui.secondary.ErrorStateFragment"
+        android:label="@string/error_state_title" />
+
+</navigation>

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_surface">
+
+    <tz.sayuu.app.ui.common.FriesianBackgroundView
+        android:id="@+id/friesian_bg_success"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/screen_horizontal_padding"
+            android:paddingVertical="28dp">
+
+            <tz.sayuu.app.ui.common.AnimatedCheckmarkView
+                android:id="@+id/view_success_checkmark"
+                android:layout_width="84dp"
+                android:layout_height="84dp"
+                android:layout_marginTop="20dp"
+                android:contentDescription="@string/collection_success_title" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/collection_success_title"
+                android:textAppearance="@style/TextAppearance.MilkFlow.PageHeading" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:text="@string/collection_saved_local"
+                android:textColor="@color/status_paid"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.MilkFlow.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp">
+
+                <TextView
+                    android:id="@+id/txt_success_details"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:lineSpacingExtra="6dp"
+                    android:padding="18dp"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_success_another"
+                style="@style/Widget.MilkFlow.Button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/record_another" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_success_receipt"
+                style="@style/Widget.MilkFlow.Button.Tonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/share_receipt" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_success_details"
+                style="@style/Widget.MilkFlow.Button.Outlined"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="@string/view_details" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_success_done"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/done"
+                android:textColor="@color/text_secondary" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

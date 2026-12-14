@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MILKFLOW Dark Mode Monochrome Palette -->
+    <color name="milkflow_white">#FFFFFF</color>
+    <color name="milkflow_bg_main">#080808</color>
+    <color name="milkflow_bg_secondary">#141413</color>
+    <color name="milkflow_black">#FFFFFF</color>
+    <color name="milkflow_deep_black">#080808</color>
+    <color name="milkflow_dark_surface">#1B1B1B</color>
+    <color name="milkflow_text_secondary">#A3A3A0</color>
+    <color name="milkflow_text_muted">#737370</color>
+    <color name="milkflow_border">#282826</color>
+    <color name="milkflow_input_bg">#1B1B1B</color>
+    <color name="milkflow_nav_bg">#1B1B1B</color>
+    <color name="milkflow_card_bg">#121211</color>
+
+    <!-- Semantic / Theme Aliases -->
+    <color name="brand_primary">#FFFFFF</color>
+    <color name="on_brand_primary">#101010</color>
+    <color name="brand_primary_dark">#080808</color>
+    <color name="brand_primary_light">#E5E5E3</color>
+    <color name="brand_accent">#FFFFFF</color>
+    <color name="brand_tint">#1F1F1D</color>
+
+    <!-- Hero Cards -->
+    <color name="hero_surface">#181817</color>
+    <color name="hero_on_surface">#FFFFFF</color>
+    <color name="hero_on_surface_muted">#A8A8A5</color>
+    <color name="hero_border">#2E2E2B</color>
+
+    <!-- Floating Oval Capsule Navigation -->
+    <color name="floating_nav_bg">#1B1B1B</color>
+    <color name="floating_nav_active">#FFFFFF</color>
+    <color name="floating_nav_active_accent">#4ADE80</color>
+    <color name="floating_nav_inactive">#8C8C88</color>
+    <color name="collect_fab_bg">#FFFFFF</color>
+    <color name="collect_fab_icon">#101010</color>
+    <color name="nav_inactive">#8C8C88</color>
+
+    <!-- Strict Functional Status Colors (Dark Mode tuned) -->
+    <color name="status_paid">#4ADE80</color>
+    <color name="status_paid_bg">#122E1C</color>
+    <color name="status_unpaid">#F87171</color>
+    <color name="status_unpaid_bg">#331616</color>
+    <color name="status_partial">#FBBF24</color>
+    <color name="status_partial_bg">#332410</color>
+    <color name="status_info">#60A5FA</color>
+    <color name="status_info_bg">#13233A</color>
+
+    <!-- Surfaces, Borders & Typography -->
+    <color name="bg_surface">#080808</color>
+    <color name="bg_secondary">#141413</color>
+    <color name="card_surface">#121211</color>
+    <color name="input_surface">#1B1B1B</color>
+    <color name="divider_subtle">#282826</color>
+    <color name="text_primary">#F8F8F6</color>
+    <color name="text_secondary">#A3A3A0</color>
+    <color name="text_muted">#737370</color>
+
+    <!-- Friesian Organic Spots (subtle dark-on-dark / light-on-dark texture) -->
+    <color name="friesian_spot_color">#FFFFFF</color>
+</resources>

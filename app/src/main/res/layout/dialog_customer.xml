@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+    <EditText android:id="@+id/customer_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/customer_name" android:inputType="textPersonName" android:maxLength="120" />
+    <EditText android:id="@+id/customer_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/card_number" android:inputType="text" android:maxLength="40" />
+    <EditText android:id="@+id/customer_phone" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/phone_optional" android:inputType="phone" android:maxLength="30" />
+</LinearLayout>

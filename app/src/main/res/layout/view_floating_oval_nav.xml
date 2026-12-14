@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="94dp"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- Deep Black Floating Oval Capsule -->
+    <LinearLayout
+        android:id="@+id/floating_nav_capsule"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/floating_nav_height"
+        android:layout_gravity="bottom"
+        android:background="@drawable/bg_floating_oval_nav"
+        android:baselineAligned="false"
+        android:elevation="10dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="10dp">
+
+        <!-- 1. Home -->
+        <LinearLayout
+            android:id="@+id/nav_item_home"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingVertical="6dp">
+
+            <ImageView
+                android:id="@+id/nav_icon_home"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="@string/nav_home"
+                android:src="@drawable/ic_nav_home"
+                app:tint="@color/floating_nav_active" />
+
+            <TextView
+                android:id="@+id/nav_label_home"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/nav_home"
+                android:textColor="@color/floating_nav_active"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <View
+                android:id="@+id/nav_dot_home"
+                android:layout_width="4dp"
+                android:layout_height="4dp"
+                android:layout_marginTop="3dp"
+                android:background="@drawable/bg_collect_fab"
+                android:backgroundTint="@color/floating_nav_active_accent" />
+        </LinearLayout>
+
+        <!-- 2. Farmers -->
+        <LinearLayout
+            android:id="@+id/nav_item_farmers"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingVertical="6dp">
+
+            <ImageView
+                android:id="@+id/nav_icon_farmers"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="@string/nav_customers"
+                android:src="@drawable/ic_nav_farmers"
+                app:tint="@color/floating_nav_inactive" />
+
+            <TextView
+                android:id="@+id/nav_label_farmers"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/nav_customers"
+                android:textColor="@color/floating_nav_inactive"
+                android:textSize="11sp" />
+
+            <View
+                android:id="@+id/nav_dot_farmers"
+                android:layout_width="4dp"
+                android:layout_height="4dp"
+                android:layout_marginTop="3dp"
+                android:alpha="0"
+                android:background="@drawable/bg_collect_fab"
+                android:backgroundTint="@color/floating_nav_active_accent" />
+        </LinearLayout>
+
+        <!-- Center Spacer beneath Elevated Collect Button -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="bottom|center_horizontal"
+            android:orientation="vertical"
+            android:paddingBottom="8dp">
+
+            <TextView
+                android:id="@+id/nav_label_collect"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/nav_collect_short"
+                android:textColor="@color/floating_nav_active"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- 4. Reports -->
+        <LinearLayout
+            android:id="@+id/nav_item_reports"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingVertical="6dp">
+
+            <ImageView
+                android:id="@+id/nav_icon_reports"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="@string/nav_reports"
+                android:src="@drawable/ic_nav_reports"
+                app:tint="@color/floating_nav_inactive" />
+
+            <TextView
+                android:id="@+id/nav_label_reports"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/nav_reports"
+                android:textColor="@color/floating_nav_inactive"
+                android:textSize="11sp" />
+
+            <View
+                android:id="@+id/nav_dot_reports"
+                android:layout_width="4dp"
+                android:layout_height="4dp"
+                android:layout_marginTop="3dp"
+                android:alpha="0"
+                android:background="@drawable/bg_collect_fab"
+                android:backgroundTint="@color/floating_nav_active_accent" />
+        </LinearLayout>
+
+        <!-- 5. Profile -->
+        <LinearLayout
+            android:id="@+id/nav_item_profile"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingVertical="6dp">
+
+            <ImageView
+                android:id="@+id/nav_icon_profile"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:contentDescription="@string/nav_profile"
+                android:src="@drawable/ic_nav_settings"
+                app:tint="@color/floating_nav_inactive" />
+
+            <TextView
+                android:id="@+id/nav_label_profile"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/nav_profile"
+                android:textColor="@color/floating_nav_inactive"
+                android:textSize="11sp" />
+
+            <View
+                android:id="@+id/nav_dot_profile"
+                android:layout_width="4dp"
+                android:layout_height="4dp"
+                android:layout_marginTop="3dp"
+                android:alpha="0"
+                android:background="@drawable/bg_collect_fab"
+                android:backgroundTint="@color/floating_nav_active_accent" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Elevated Central Circular Collect Button -->
+    <FrameLayout
+        android:id="@+id/btn_floating_collect"
+        android:layout_width="@dimen/collect_fab_size"
+        android:layout_height="@dimen/collect_fab_size"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/bg_collect_fab"
+        android:clickable="true"
+        android:contentDescription="@string/new_collection"
+        android:elevation="16dp"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackgroundBorderless">
+
+        <ImageView
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_gravity="center"
+            android:contentDescription="@string/new_collection"
+            android:src="@drawable/ic_nav_collect"
+            app:tint="@color/collect_fab_icon" />
+    </FrameLayout>
+</FrameLayout>

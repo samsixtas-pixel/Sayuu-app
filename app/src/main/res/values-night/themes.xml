@@ -1,0 +1,30 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Sayuu" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorOnPrimary">@color/on_brand_primary</item>
+        <item name="colorPrimaryContainer">@color/brand_tint</item>
+        <item name="colorOnPrimaryContainer">@color/text_primary</item>
+        <item name="colorSecondary">@color/brand_primary_light</item>
+        <item name="colorOnSecondary">@color/on_brand_primary</item>
+        <item name="colorSecondaryContainer">@color/bg_secondary</item>
+        <item name="colorOnSecondaryContainer">@color/text_primary</item>
+        <item name="android:colorBackground">@color/bg_surface</item>
+        <item name="colorSurface">@color/card_surface</item>
+        <item name="colorSurfaceVariant">@color/input_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/divider_subtle</item>
+        <item name="colorOutlineVariant">@color/divider_subtle</item>
+
+        <item name="materialCardViewStyle">@style/Widget.MilkFlow.Card</item>
+        <item name="materialButtonStyle">@style/Widget.MilkFlow.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.MilkFlow.Button.Outlined</item>
+        <item name="textInputStyle">@style/Widget.MilkFlow.TextInputLayout</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">false</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+</resources>

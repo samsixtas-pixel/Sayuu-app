@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_surface"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:paddingBottom="@dimen/root_scroll_bottom_clearance">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/screen_horizontal_padding"
+        android:paddingTop="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/screen_reports"
+            android:textAppearance="@style/TextAppearance.MilkFlow.PageHeading" />
+
+        <TextView
+            android:id="@+id/txt_reports_data_source"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_status_badge_info"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="10dp"
+            android:text="@string/data_source_local"
+            android:textColor="@color/status_info"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_report_daily"
+            style="@style/Widget.MilkFlow.Button.Tonal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="start|center_vertical"
+            android:text="@string/daily_report" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_report_weekly"
+            style="@style/Widget.MilkFlow.Button.Tonal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="start|center_vertical"
+            android:text="@string/weekly_report" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_report_monthly"
+            style="@style/Widget.MilkFlow.Button.Tonal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="start|center_vertical"
+            android:text="@string/monthly_report" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_report_farmer_perf"
+            style="@style/Widget.MilkFlow.Button.Tonal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="start|center_vertical"
+            android:text="@string/farmer_performance" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_report_session"
+            style="@style/Widget.MilkFlow.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="start|center_vertical"
+            android:text="@string/session_comparison_report" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_report_area"
+            style="@style/Widget.MilkFlow.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="start|center_vertical"
+            android:text="@string/area_report" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_report_quality"
+            style="@style/Widget.MilkFlow.Button.Outlined"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="start|center_vertical"
+            android:text="@string/quality_report" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_report_export"
+            style="@style/Widget.MilkFlow.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/export_reports" />
+    </LinearLayout>
+</ScrollView>
